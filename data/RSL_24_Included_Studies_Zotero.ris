@@ -1,0 +1,364 @@
+TY  - JOUR
+AU  - Ramollari, E
+AU  - Vajjhala, NR
+AU  - Kumar, R
+AU  - Ramchandani, K
+AU  - Mahraj, R
+AU  - Hussain, K
+TI  - Breast Ultrasound Classification Under Cross-Dataset Shift: A Multi-Seed Benchmark of Convolutional Networks, a Vision Transformer, and a Self-Supervised Foundation Model
+JO  - Algorithms
+PY  - 2026
+VL  - 19
+IS  - 11
+SP  - 1011
+DO  - 10.3390/a19111011
+UR  - https://doi.org/10.3390/a19111011
+N1  - Primary study included in SLR: E01 (R017) | BibTeX key: ramollari2026_r017
+ER  - 
+
+TY  - JOUR
+AU  - Pandya, S
+AU  - Patel, P
+AU  - Nord, BD
+AU  - Walmsley, M
+AU  - Ciprijanovic, A
+TI  - SIDDA: SInkhorn Dynamic Domain Adaptation for image classification with equivariant neural networks
+JO  - Machine Learning: Science and Technology
+PY  - 2025
+VL  - 6
+IS  - 3
+SP  - 035054
+DO  - 10.1088/2632-2153/adf701
+UR  - https://doi.org/10.1088/2632-2153/adf701
+N1  - Primary study included in SLR: E02 (R026) | BibTeX key: pandya2025_r026
+ER  - 
+
+TY  - JOUR
+AU  - He, PH
+AU  - Fu, W
+AU  - Wang, LF
+AU  - Fu, T
+TI  - Calibrating deep classifiers with dynamic confidence propagation and adaptive normalization
+JO  - Scientific Reports
+PY  - 2026
+VL  - 16
+IS  - 1
+SP  - 10959
+DO  - 10.1038/s41598-026-39842-4
+UR  - https://doi.org/10.1038/s41598-026-39842-4
+N1  - Primary study included in SLR: E03 (R030) | BibTeX key: he2026_r030
+ER  - 
+
+TY  - JOUR
+AU  - Kalejahi, BK
+AU  - Khan, S
+AU  - Akhrorov, M
+AU  - Rajabi, MJ
+AU  - Aziz, A
+TI  - Uncertainty-Aware Prediction Across Endoscopic Domains: Laryngeal Narrow-Band and Gastrointestinal Imaging
+JO  - Biomedicines
+PY  - 2026
+VL  - 14
+IS  - 7
+SP  - 1616
+DO  - 10.3390/biomedicines14071616
+UR  - https://doi.org/10.3390/biomedicines14071616
+N1  - Primary study included in SLR: E04 (R032) | BibTeX key: kalejahi2026_r032
+ER  - 
+
+TY  - JOUR
+AU  - Aly, M
+AU  - Alotaibi, NM
+TI  - Adaptive Hybrid Transformer Framework With Dynamic Convolution, Confidence-Aware Learning, and Cross-Domain Feature Alignment for Automated Steel Surface Defect Recognition
+JO  - IEEE Access
+PY  - 2026
+VL  - 14
+SP  - 160728
+EP  - 160769
+DO  - 10.1109/access.2026.3744265
+UR  - https://doi.org/10.1109/access.2026.3744265
+N1  - Primary study included in SLR: E05 (R035) | BibTeX key: aly2026_r035
+ER  - 
+
+TY  - JOUR
+AU  - Younis, A
+AU  - Qiang, L
+AU  - Rehman, A
+AU  - Hussain, H
+AU  - Adamu, MJ
+AU  - Kawuwa, HB
+TI  - A calibration-aware hierarchical CNN-SWIN fusion framework for robust Cross-Dataset brain MRI analysis
+JO  - Frontiers in Neuroscience
+PY  - 2026
+VL  - 20
+SP  - 1782306
+DO  - 10.3389/fnins.2026.1782306
+UR  - https://doi.org/10.3389/fnins.2026.1782306
+N1  - Primary study included in SLR: E06 (R039) | BibTeX key: younis2026_r039
+ER  - 
+
+TY  - JOUR
+AU  - Wang, LL
+TI  - Breast Ultrasound AI Under Dataset Shift: A Patient-Leakage-Aware Benchmark
+JO  - Diagnostics
+PY  - 2026
+VL  - 16
+IS  - 10
+SP  - 1537
+DO  - 10.3390/diagnostics16101537
+UR  - https://doi.org/10.3390/diagnostics16101537
+N1  - Primary study included in SLR: E07 (R056) | BibTeX key: wang2026_r056
+ER  - 
+
+TY  - JOUR
+AU  - Shrivastava, T
+AU  - Agrawal, AK
+AU  - Shukla, A
+AU  - Dubey, P
+TI  - An uncertainty-aware evaluation framework based on hierarchical vision transformers for robust cross-domain plant leaf disease classification
+JO  - Scientific Reports
+PY  - 2026
+VL  - 16
+IS  - 1
+SP  - 24348
+DO  - 10.1038/s41598-026-55107-6
+UR  - https://doi.org/10.1038/s41598-026-55107-6
+N1  - Primary study included in SLR: E08 (R076) | BibTeX key: shrivastava2026_r076
+ER  - 
+
+TY  - JOUR
+AU  - Sajid, MZ
+AU  - Hamid, MF
+AU  - Almuqren, L
+AU  - Al-Shamri, MYH
+AU  - Nam, Y
+AU  - Kang, BG
+TI  - EvidentialAD: Single-Pass Evidential Deep Learning for Calibrated Alzheimer Disease Staging and Clinical Deferral from Structural MRI
+JO  - CMES - Computer Modeling in Engineering & Sciences
+PY  - 2026
+VL  - 149
+IS  - 1
+DO  - 10.32604/cmes.2026.090130
+UR  - https://doi.org/10.32604/cmes.2026.090130
+N1  - Primary study included in SLR: E09 (R086) | BibTeX key: sajid2026_r086
+ER  - 
+
+TY  - JOUR
+AU  - Xiang, K
+AU  - Shi, DX
+AU  - Zhu, XB
+TI  - Quantifying the reliability gap in cross-domain plant disease classification: benchmarking the limited efficacy of standard mitigation techniques under controlled-to-field shift
+JO  - Frontiers in Plant Science
+PY  - 2026
+VL  - 17
+SP  - 1826962
+DO  - 10.3389/fpls.2026.1826962
+UR  - https://doi.org/10.3389/fpls.2026.1826962
+N1  - Primary study included in SLR: E10 (R106) | BibTeX key: xiang2026_r106
+ER  - 
+
+TY  - JOUR
+AU  - Poyrazer, M
+AU  - Yagci, H
+AU  - Erten, R
+TI  - How well do frozen foundation models transfer? A calibration-focused benchmark for diabetic retinopathy grading
+JO  - Frontiers in Medicine
+PY  - 2026
+VL  - 13
+SP  - 1815982
+DO  - 10.3389/fmed.2026.1815982
+UR  - https://doi.org/10.3389/fmed.2026.1815982
+N1  - Primary study included in SLR: E11 (R110) | BibTeX key: poyrazer2026_r110
+ER  - 
+
+TY  - JOUR
+AU  - Abulfaraj, AW
+TI  - Cross-Center Vision-Language Transformer for Robust Mammography-Based Breast Cancer Diagnosis
+JO  - Bioengineering
+PY  - 2026
+VL  - 13
+IS  - 6
+SP  - 653
+DO  - 10.3390/bioengineering13060653
+UR  - https://doi.org/10.3390/bioengineering13060653
+N1  - Primary study included in SLR: E12 (R111) | BibTeX key: abulfaraj2026_r111
+ER  - 
+
+TY  - JOUR
+AU  - Abdikenov, B
+AU  - Imasheva, A
+AU  - Izdibay, D
+AU  - Zhaksylyk, T
+TI  - Operating-Point Collapse Under Normal-Class Source Confounding in Cross-Dataset Breast Ultrasound Classification
+JO  - Information
+PY  - 2026
+VL  - 17
+IS  - 10
+SP  - 954
+DO  - 10.3390/info17100954
+UR  - https://doi.org/10.3390/info17100954
+N1  - Primary study included in SLR: E13 (R147) | BibTeX key: abdikenov2026_r147
+ER  - 
+
+TY  - CONF
+AU  - Hebbalaguppe, Ramya
+AU  - Prakash, Jatin
+AU  - Madan, Neelabh
+AU  - Arora, Chetan
+TI  - A Stitch in Time Saves Nine: A Train-Time Regularizing Loss for Improved Neural Network Calibration
+T2  - Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+PY  - 2022
+SP  - 16060
+EP  - 16069
+DO  - 10.1109/cvpr52688.2022.01561
+UR  - https://doi.org/10.1109/cvpr52688.2022.01561
+N1  - Primary study included in SLR: E14 (R215) | BibTeX key: hebbalaguppe2022_r215
+ER  - 
+
+TY  - JOUR
+AU  - Gharagyozyan, Gor
+AU  - Haroutunian, Mariam
+TI  - Improving Robust Image Classification Under Common Corruptions: A Pde-Regularized Variational Information Bottleneck Network
+JO  - World Journal of Sensor Network Research
+PY  - 2026
+VL  - 3
+IS  - 3
+SP  - 1
+EP  - 10
+DO  - 10.63620/mkwjsnr.2026.1051
+UR  - https://doi.org/10.63620/mkwjsnr.2026.1051
+N1  - Primary study included in SLR: E15 (R229) | BibTeX key: gharagyozyan2026_r229
+ER  - 
+
+TY  - CONF
+AU  - Krishnan, Ranganath
+AU  - Tickoo, Omesh
+TI  - Improving model calibration with accuracy versus uncertainty optimization
+T2  - Advances in Neural Information Processing Systems (NeurIPS)
+PY  - 2020
+VL  - 33
+SP  - 18237
+EP  - 18248
+DO  - 10.48550/arxiv.2012.07923
+UR  - https://doi.org/10.48550/arxiv.2012.07923
+N1  - Primary study included in SLR: E16 (R234) | BibTeX key: krishnan2020_r234
+ER  - 
+
+TY  - JOUR
+AU  - MC, Shanker
+AU  - Ram, N.Sankar
+AU  - Krishnan, V.
+AU  - Venkateswararao, Pinagadi
+AU  - Michael, Therasa
+AU  - Kaviarasan, Solayan
+TI  - Multi-Resolution Attention-Fused, Calibration-Aware Diagnosis of Kidney CT (Normal/Cyst/Stone/Tumour)
+JO  - International Journal of Engineering and Manufacturing
+PY  - 2026
+VL  - 16
+IS  - 5
+SP  - 255
+EP  - 271
+DO  - 10.5815/ijem.2026.05.14
+UR  - https://doi.org/10.5815/ijem.2026.05.14
+N1  - Primary study included in SLR: E17 (R235) | BibTeX key: mc2026_r235
+ER  - 
+
+TY  - CONF
+AU  - Dahal, Lavsen
+AU  - Bhandari, Yubraj
+AU  - Rubin, Geoffrey
+AU  - Lo, Joseph
+TI  - JANUS: Anatomy-Conditioned Gating for Robust CT Triage Under Distribution Shift
+T2  - Lecture Notes in Computer Science (LNCS)
+PY  - 2026
+SP  - 283
+EP  - 293
+DO  - 10.1007/978-3-032-38072-2_28
+UR  - https://doi.org/10.1007/978-3-032-38072-2_28
+N1  - Primary study included in SLR: E18 (R242) | BibTeX key: dahal2026_r242
+ER  - 
+
+TY  - JOUR
+AU  - Almisned, Faisal
+AU  - Shuaibu, Ibrahim
+TI  - Rigorous multi-seed evaluation of domain generalization strategies for multi-center tuberculosis detection in chest radiography
+JO  - Scientific Reports
+PY  - 2026
+VL  - 16
+DO  - 10.1038/s41598-026-81727-z
+UR  - https://doi.org/10.1038/s41598-026-81727-z
+N1  - Primary study included in SLR: E19 (R267) | BibTeX key: almisned2026_r267
+ER  - 
+
+TY  - JOUR
+AU  - Li, Qingmei
+TI  - Hybrid Quantum–Classical Convolutional Networks for Robust Multimodal Pattern Recognition
+JO  - Journal of Quantum Artificial Intelligence
+PY  - 2026
+VL  - 1
+IS  - 1
+SP  - 52
+DO  - 10.63913/jqai.v1i1.4
+UR  - https://doi.org/10.63913/jqai.v1i1.4
+N1  - Primary study included in SLR: E20 (R276) | BibTeX key: li2026_r276
+ER  - 
+
+TY  - JOUR
+AU  - Haddad, Abbas
+AU  - Sehen, Mustafa
+AU  - Hussein, Karrar
+AU  - Khalid, Hiyam
+TI  - Multi-branch Convolutional and Ensemble Learning Framework with Learnable Fusion Gating for Explainable Diabetic Retinopathy Grading
+JO  - International Journal of Intelligent Engineering and Systems
+PY  - 2026
+VL  - 19
+IS  - 9
+SP  - 1457
+EP  - 1483
+DO  - 10.22266/ijies2026.0930.70
+UR  - https://doi.org/10.22266/ijies2026.0930.70
+N1  - Primary study included in SLR: E21 (R294) | BibTeX key: haddad2026_r294
+ER  - 
+
+TY  - CONF
+AU  - Kugathasan, Vinith
+AU  - Khan, Muhammad
+TI  - Multiclass Alignment of Confidence and Certainty for Network Calibration
+T2  - Lecture Notes in Computer Science (LNCS)
+PY  - 2024
+SP  - 589
+EP  - 604
+DO  - 10.1007/978-3-031-54605-1_38
+UR  - https://doi.org/10.1007/978-3-031-54605-1_38
+N1  - Primary study included in SLR: E22 (R295) | BibTeX key: kugathasan2024_r295
+ER  - 
+
+TY  - JOUR
+AU  - Mettu, Venkata
+AU  - Obiliachigari, Sree
+AU  - Mandali, Siri
+AU  - Obiliachigari, Sai
+TI  - H-UQ-MFF: Hybrid Uncertainty-Aware Multi-Feature Fusion for Clinically-Translatable Glaucoma Detection with FDA-Compliant Validation
+JO  - Open Journal of Ophthalmology
+PY  - 2026
+VL  - 16
+IS  - 2
+SP  - 104
+EP  - 136
+DO  - 10.4236/ojoph.2026.162012
+UR  - https://doi.org/10.4236/ojoph.2026.162012
+N1  - Primary study included in SLR: E23 (R334) | BibTeX key: mettu2026_r334
+ER  - 
+
+TY  - JOUR
+AU  - Ferianc, Martin
+AU  - Bohdal, Ondrej
+AU  - Hospedales, Timothy
+AU  - Rodrigues, Miguel
+TI  - Navigating Noise: A Study of How Noise Influences Generalisation and Calibration of Neural Networks
+JO  - Transactions on Machine Learning Research (TMLR)
+PY  - 2024
+DO  - 10.48550/arxiv.2306.17630
+UR  - https://doi.org/10.48550/arxiv.2306.17630
+N1  - Primary study included in SLR: E24 (R350) | BibTeX key: ferianc2024_r350
+ER  - 
