@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this PRISMA 2020 dataset, extraction workbook, or meta-analysis code, please cite it as below."
+title: "Uncertainty Calibration of Deep Neural Networks Under Domain Shift in Image Classification: A Systematic Review and Meta-Analysis"
+authors:
+  - family-names: "Morales Robles"
+    given-names: "Jeancarlo"
+    orcid: "https://orcid.org/0009-0006-8220-2395"
+    affiliation: "School of Systems Engineering and Artificial Intelligence, Universidad Privada Antenor Orrego, Trujillo, Peru"
+    email: "jmoralesr14@upao.edu.pe"
+  - family-names: "Cueva Chávez"
+    given-names: "Walter Manuel"
+    orcid: "https://orcid.org/0000-0001-9660-6354"
+    affiliation: "School of Systems Engineering and Artificial Intelligence, Universidad Privada Antenor Orrego, Trujillo, Peru"
+version: "1.0.0"
+date-released: "2026-12-01"
+license: MIT
+repository-code: "https://github.com/jeancdevx/Uncertainty-Calibration-of-Deep-Neural-Networks-Under-Domain-Shift-in-Image-Classification"
+keywords:
+  - uncertainty calibration
+  - domain shift
+  - deep neural networks
+  - image classification
+  - expected calibration error
+  - meta-analysis
+  - PRISMA 2020
